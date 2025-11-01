@@ -1,0 +1,28 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #b31d1d;
+    margin: 0;
+    padding: 0;
+}
+
+.container {
+    width: 70%;
+    background: white;
+    margin: 20px auto;
+    padding: 20px;
+    border: 1px solid #0d0909;
+}
+
+h1 {
+    margin-bottom: 5px;
+}
+
+p, li {
+    font-size: 15px;
+    line-height: 1.5;
+}
+
+h2 {
+    margin-top: 20px;
+    border-bottom: 1px solid #5e16dc;
+}
